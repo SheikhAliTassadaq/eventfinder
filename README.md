@@ -4,7 +4,7 @@ A simple featured events page I built as part of a web development assessment. T
 
 ## Live Preview
 
----
+https://sheikhalitassadaq.github.io/eventfinder/
 
 ## What I Used
 
