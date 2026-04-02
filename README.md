@@ -48,7 +48,7 @@ Then open `index.html` directly.
 ## Folder Structure
 
 ```
-dynamic360 task/
+eventfinder/
 ├── index.html
 └── README.md
 ```
